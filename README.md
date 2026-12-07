@@ -1,4 +1,4 @@
-# IDAI101_1000675_Moksh_Kothari
+# IDAI102_1000675_Moksh_Kothari
 # 💊 MedTimer – Daily Medicine Companion
 
 **A Python-based medicine tracking application built using Streamlit.**
